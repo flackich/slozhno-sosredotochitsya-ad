@@ -5,6 +5,7 @@
   --cover: url('../images/cover-image-dark.png');
   --text: #f1b2ce;
   --accent: #ff0070;
+  --heading-shadow: var(--accent);
   --title: #db00ff;
   --label: #ff0070;
   --highlight-text: #000028;
@@ -16,5 +17,11 @@
 @media (width >= 768px) {
   :root {
     --inset: 20px;
+  }
+}
+
+@media (width >= 1024px) {
+  :root {
+    --heading-shadow: #ff0070;
   }
 }
